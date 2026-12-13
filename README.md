@@ -1,1 +1,0 @@
-A Pomodoro timer is a tool used to break work into short, focused intervals—traditionally 25 minutes of work followed by a 5-minute break—as part of the Pomodoro Technique. After four work intervals, you take a longer break of about 15 to 30 minutes. You can adjust your time and break according to your task's time requirement. 
